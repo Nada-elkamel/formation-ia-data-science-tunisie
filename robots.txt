@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nada-elkamel.github.io/formation-ia-data-science-tunisie/sitemap.xml
